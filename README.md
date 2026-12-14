@@ -13,9 +13,8 @@ backend systems that move money and data at scale.
 
 ## What I'm building now
 
-- **Kuźnia**: a software factory as a product. A Claude Code plugin that sets up a company's delivery run
-  by agents (builder, verifier, planner) and gives the owner one panel for decisions, approvals and corrections.
-  v0.1.0, runs locally.
+- **Kuźnia**: a software factory as a product. Agents (builder, verifier, planner) run a company's software
+  delivery, and the owner works from one panel for decisions, approvals and corrections. v0.1.0, runs locally.
 - **virtual-architect** (Ilarix Labs): turns an idea or an existing codebase into checked architecture:
   decisions with fitness rules proven by a seeded violation, a C4 model and a threat model per trust boundary.
 - **vSOC** (design stage): agent-run security operations, where every likely incident has a rehearsed
