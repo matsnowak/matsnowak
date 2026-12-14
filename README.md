@@ -8,7 +8,7 @@ I owned the architecture, the contracts and the review: 460+ merged pull request
 platform and a new feature from PRD to production roughly every week. Before that, more than ten years on
 backend systems that move money and data at scale.
 
-**Now:** open to Staff / Principal backend, platform and software architect roles, employment or B2B contract.
+**Now:** open to Staff / Principal backend, platform, software architect and AI-native engineering roles, employment or B2B contract.
 · [LinkedIn](https://www.linkedin.com/in/matsnowak/)
 
 ## What I'm building now
